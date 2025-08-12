@@ -1,0 +1,25 @@
+{
+  "name": "project-management",
+  "version": "1.0.0",
+  "description": "A project management application for beginners",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "project",
+    "api's",
+    "api",
+    "creations"
+  ],
+  "author": "Anish Kumar",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "prettier": "3.6.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1"
+  }
+}
